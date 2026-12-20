@@ -145,3 +145,6 @@ https://github.com/omkar658/Bank_Loan_Analysis/blob/main/Bank_Loan_Summary.png
 ### Dashboard Overview
 https://github.com/omkar658/Bank_Loan_Analysis/blob/main/Bank_Loan_Overview.png
 
+### Dashboard Details
+https://github.com/omkar658/Bank_Loan_Analysis/blob/main/Bank_Loan_Details.png
+
