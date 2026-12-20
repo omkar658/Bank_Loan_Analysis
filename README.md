@@ -140,13 +140,8 @@ Examines loan distribution across home ownership categories to understand borrow
 The following screenshots showcase the interactive Bank Loan Analysis Dashboard developed using Power BI.
 
 ### Dashboard Summary
-
-
-
-
-
-
-
+https://github.com/omkar658/Bank_Loan_Analysis/blob/main/Bank_Loan_Summary.png
 
 ### Dashboard Overview
+
 
